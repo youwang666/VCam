@@ -1,4 +1,4 @@
-1. 在 Git
+
 ```bash
 cd VCam
 git init
